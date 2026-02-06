@@ -1,0 +1,18 @@
+{
+  "name": "Auralex AI Studio",
+  "short_name": "Auralex",
+  "description": "Premium AI Handwriting & Media Digitizer.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3235/3235042.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

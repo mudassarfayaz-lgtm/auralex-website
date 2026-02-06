@@ -1,0 +1,8 @@
+{
+  "name": "Auralex",
+  "description": "Premium AI Studio.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
